@@ -10,6 +10,15 @@
   position: fixed;
   z-index: 2147483647;
 }
+
+.glass{transition:transform .7s cubic-bezier(.34,1.56,.64,1),box-shadow .7s ease}
+.glass:hover{transform:translateY(-4px) scale(1.008)}
+.glass:active{transform:scale(.985)}
+.nav-group-btn{transition:transform .6s cubic-bezier(.34,1.8,.64,1)}
+.nav-group-btn:active{transform:scale(.9)}
+.app-icon{transition:transform .65s cubic-bezier(.34,1.8,.64,1)}
+.app-item:hover .app-icon{transform:scale(1.08)}
+.app-item:active .app-icon{transform:scale(.9)}
 </style><script data-metaai-safe-area-runtime>// (c) Meta Platforms, Inc. and affiliates. Confidential and proprietary.
 
 (() => {
